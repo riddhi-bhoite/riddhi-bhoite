@@ -72,7 +72,11 @@ A collection of programs and implementations in C++ as I continue practising pro
 - Exploring the world of software development, one project at a time.
 
 ---
+## 📊 GitHub Overview
 
+options: username=riddhi-bhoite&show_icons=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&contribs_include_own_repos=true
+
+---
 ## 🤝 Let's Connect!
 
 I'm always happy to connect with people who enjoy building, exploring and learning new things.
