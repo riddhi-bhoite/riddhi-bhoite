@@ -76,9 +76,7 @@ A collection of programs and implementations in C++ as I continue practising pro
 ## 📊 GitHub Overview
 
 <p align="center">
-  <a href="https://github.com/riddhi-bhoite">
-    <img src="https://img.shields.io/badge/GitHub-riddhi--bhoite-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
-  </a>
+  <img src="./profile/stats.svg" alt="Riddhi's GitHub Statistics" />
 </p>
 
 <p align="center">
