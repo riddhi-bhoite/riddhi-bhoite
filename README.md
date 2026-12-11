@@ -73,18 +73,6 @@ A collection of programs and implementations in C++ as I continue practising pro
 
 ---
 
-## 📊 GitHub Overview
-
-<p align="center">
-  <img src="./profile/stats.svg" alt="Riddhi's GitHub Statistics" />
-</p>
-
-<p align="center">
-  <i>Exploring, building and contributing to projects one commit at a time.</i>
-</p>
-
----
-
 ## 🤝 Let's Connect!
 
 I'm always happy to connect with people who enjoy building, exploring and learning new things.
