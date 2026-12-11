@@ -8,7 +8,7 @@ I started with programming and gradually got interested in web development, prob
 
 - 🎓 Pursuing B.Tech in Computer Engineering at PCCOE, Pune.
 - 💻 Interested in Software Development, Web Development and Problem Solving.
-- 🌱 Currently working on improving my Java, DSA and full-stack development skills.
+- 🌱 Currently improving my Java, DSA and full-stack development skills.
 - 🛠️ Enjoy building projects, working with APIs and exploring different technologies.
 - 🤝 Always open to collaborating, sharing ideas and learning from others.
 
@@ -36,24 +36,30 @@ Full-Stack Development | Data Structures & Algorithms | Software Engineering
 
 ## 🚀 Projects I've Worked On
 
-Here are a few projects I've been involved in, each giving me an opportunity to learn and try something different.
-
 ### ♻️ Electrofine – Smart E-Waste Management
+
 A web-based platform developed to connect individuals, businesses and e-waste collectors, making electronic waste collection and recycling more accessible.
 
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
+
 ### 🌐 PCCOE ACM-W Website
+
 Contributing to the website and digital presence of the PCCOE ACM-W student chapter, working on website development, updates and event-related features.
 
 ### 🌾 AI-Based Crop Yield Prediction
+
 A machine learning project focused on predicting crop yield using agricultural data and exploring how data-driven insights can help farmers.
 
 ### 🏙️ UrbanAir360
+
 A project developed around UN Sustainable Development Goal 11, focusing on sustainable cities and communities.
 
 ### 🏥 LabCore – Diagnostic Lab Management
+
 A PHP and MySQL-based application designed to manage diagnostic laboratory operations.
 
 ### 💡 Data Structures & Algorithms
+
 A collection of programs and implementations in C++ as I continue practising problem-solving and strengthening my fundamentals.
 
 ---
@@ -69,9 +75,15 @@ A collection of programs and implementations in C++ as I continue practising pro
 
 ## 📊 GitHub Overview
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=riddhi-bhoite&show_icons=true&theme=transparent&hide_border=true)
+<p align="center">
+  <a href="https://github.com/riddhi-bhoite">
+    <img src="https://img.shields.io/badge/GitHub-riddhi--bhoite-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+  </a>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=riddhi-bhoite&layout=compact&theme=transparent&hide_border=true)
+<p align="center">
+  <i>Exploring, building and contributing to projects one commit at a time.</i>
+</p>
 
 ---
 
@@ -80,9 +92,11 @@ A collection of programs and implementations in C++ as I continue practising pro
 I'm always happy to connect with people who enjoy building, exploring and learning new things.
 
 - **GitHub:** [@riddhi-bhoite](https://github.com/riddhi-bhoite)
-- **LinkedIn:** Add your LinkedIn profile
-- **Email:** Add your professional email
+- **LinkedIn:** https://www.linkedin.com/in/riddhi-bhoite-a148152b0
+- **Email:** riddhibhoite@gmail.com
 
 ---
 
-*Still learning, still building, and figuring things out along the way. That's what makes this journey interesting!* ✨
+<p align="center">
+  <i>Still learning, still building, and figuring things out along the way. That's what makes this journey interesting!</i> ✨
+</p>
