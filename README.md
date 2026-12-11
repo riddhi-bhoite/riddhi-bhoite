@@ -74,7 +74,13 @@ A collection of programs and implementations in C++ as I continue practising pro
 ---
 ## 📊 GitHub Overview
 
-options: username=riddhi-bhoite&show_icons=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&contribs_include_own_repos=true
+<p align="center">
+  <img src="./profile/stats.svg" alt="Riddhi's GitHub Statistics" />
+</p>
+
+<p align="center">
+  <i>Exploring, building and contributing to projects one commit at a time.</i>
+</p>
 
 ---
 ## 🤝 Let's Connect!
